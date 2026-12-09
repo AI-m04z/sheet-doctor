@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+cleaned*.xlsx
+!samples/cleaned_sales.xlsx

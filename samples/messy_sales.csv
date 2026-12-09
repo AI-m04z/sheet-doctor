@@ -1,0 +1,44 @@
+﻿Order ID ,Customer Name,City,Order Date,Amount (EGP),Qty,Notes
+ORD-1001,Ahmed Samir,Giza,2026-11-03,320.00 EGP,1,PAID
+ORD-1002,Mariam Adel,Giza,2026-11-03,180.00 EGP,2,
+ORD-1003,Youssef Fathy,Giza,05/11/2026,180,2,
+ORD-1004,Youssef Fathy,Cairo,05/11/2026,"1,250.00 EGP",2,PAID
+ORD-1005,Salma Nabil,Giza,21 Nov 2026,180.00 EGP,1,  paid  
+ORD-1006,Salma Nabil,Alx,7/11/2026,180,3,follow up 
+ORD-1007,Salma Nabil,Cairo,2026-11-14,240.00 EGP,2,
+ORD-1008,Salma Nabil,Alexandria,12 Nov 2026,"1,250.00 EGP",3,
+ORD-1009,Omar Khaled,Cairo,2026-11-03,1250,2,follow up 
+,,,,,,
+ORD-1010,Salma Nabil,Giza,17/11/2026,"2,400.00 EGP",4,PAID
+ORD-1011,Mariam Adel,CAIRO,12 Nov 2026,480.00 EGP,2,  paid  
+ORD-1012,Salma Nabil,CAIRO,2026-11-24,-480.00,3,follow up 
+ORD-1013,Salma Nabil,Cairo,05/11/2026,320.00 EGP,4,  paid  
+ORD-1014,Ahmed Samir,Giza,21 Nov 2026,320.00 EGP,1,
+ORD-1015,Salma Nabil,Alx,17/11/2026,1250,3,paid
+ORD-1016,Youssef Fathy,Giza,2026-11-24,"1,250.00 EGP",1,
+ORD-1017,Youssef Fathy,Alexandria,05/11/2026,320.00 EGP,1,paid
+ORD-1018,Salma Nabil,Alexandria,2026-11-24,2400,,follow up 
+ORD-1019,Mariam Adel,Cairo,2026-11-24,"2,400.00 EGP",3,  paid  
+ORD-1020,Nour Hassan,Giza,2026-11-03,"1,250.00 EGP",2,paid
+ORD-1021,Omar Khaled,cairo ,21 Nov 2026,240,4,follow up 
+ORD-1022,Ahmed Samir,Giza,21 Nov 2026,180.00 EGP,3,  paid  
+ORD-1005,Salma Nabil,Giza,21 Nov 2026,180.00 EGP,1,  paid  
+ORD-1023,Salma Nabil,CAIRO,21 Nov 2026,480.00 EGP,3,follow up 
+ORD-1024,Ahmed Samir,Cairo,7/11/2026,240,2,  paid  
+ORD-1025,Ahmed Samir,Cairo,2026-11-24,"2,400.00 EGP",2,paid
+ORD-1026,Nour Hassan,cairo ,21 Nov 2026,320.00 EGP,3,PAID
+ORD-1027,Mariam Adel,cairo ,2026-11-03,1250,4,PAID
+ORD-1028,Youssef Fathy,Giza,21 Nov 2026,480.00 EGP,1,follow up 
+ORD-1029,Youssef Fathy,Cairo,12 Nov 2026,"2,400.00 EGP",1,  paid  
+ORD-1030,Ahmed Samir,Cairo,17/11/2026,480,1,
+ORD-1031,Salma Nabil,cairo ,05/11/2026,180.00 EGP,3,PAID
+ORD-1032,Nour Hassan,Alx,12 Nov 2026,180.00 EGP,4,  paid  
+ORD-1033,Mariam Adel,CAIRO,17/11/2026,2400,4,
+ORD-1034,Youssef Fathy,Giza,2026-11-24,180.00 EGP,4,paid
+ORD-1035,Ahmed Samir,Cairo,17/11/2026,180.00 EGP,3,follow up 
+ORD-1036,Ahmed Samir,Giza,2026-11-03,2400,2,PAID
+ORD-1037,Ahmed Samir,Alexandria,2026-11-03,320.00 EGP,3,
+ORD-1038,Mariam Adel,Giza,17/11/2026,"2,400.00 EGP",2,paid
+ORD-1039,Salma Nabil,Giza,17/11/2026,240,2,PAID
+ORD-1040,Ahmed Samir,Alx,21 Nov 2026,240.00 EGP,2,  paid  
+ORD-1008,Salma Nabil,Alexandria,12 Nov 2026,"1,250.00 EGP",3,
