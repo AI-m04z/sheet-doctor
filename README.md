@@ -82,3 +82,7 @@ An accountant, an operations manager, or an e-commerce seller with a recurring m
 has to be clean before it goes into a report or an accounting system. The recurring version of this
 job is worth more than the one-off: a script they run themselves every month, plus a short written
 report of what changed.
+
+## Author and license
+
+Written by Moaz Mohamed Mostafa. Released under the MIT license; see [LICENSE](LICENSE).
